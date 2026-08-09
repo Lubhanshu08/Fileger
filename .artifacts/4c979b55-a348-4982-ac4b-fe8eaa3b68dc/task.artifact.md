@@ -1,0 +1,8 @@
+- [x] Remove Cloud Connection UI from MainActivity
+    - [x] Remove `cloudFab` initialization
+    - [x] Remove click listener for `menu_new_cloud`
+    - [x] Remove focus logic for `cloudFab`
+- [x] Remove Cloud Connection entries from Drawer
+    - [x] Remove `CLOUDS_GROUP` logic
+    - [x] Remove loop for cloud accounts
+- [x] Verify build and UI
